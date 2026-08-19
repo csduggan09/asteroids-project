@@ -60,7 +60,7 @@ def main():
                 if ast.collides_with(shot):
                     log_event("asteroid_shot")
                     shot.kill()
-                    ast.kill()
+                    ast.split()
 
 if __name__ == "__main__":
     main()
